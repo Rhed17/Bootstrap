@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Introducción a Bootstrap</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../bootstrap-5.3.0-alpha1-dist/css/bootstrap.css">
+    <script src="../bootstrap-5.3.0-alpha1-dist/js/bootstrap.js"></script>
+    <link rel="stylesheet" href="css/app.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap-icons/1.10.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <header class="header p-5 mb-5">
+        <h1 class="text-center">Bootstrap 5 - La Guía Completa inc. BEM y SASS +10 Proyectos</h1>
+        <p class="text-center text-white">Básicos de Bootstrap 5</p>
+    </header>
+
+    <section class="seccion contenedores">
+        <h1 class="text-center my-5 heading">Contenedores</h1>
+        <div class="container-sm">Container<span>-sm</span></div>
+        <div class="container-md">Container<span>-md</span></div>
+        <div class="container-lg">Container<span>-lg</span></div>
+        <div class="container-xl">Container<span>-xl</span></div>
+        <div class="container-xxl">Container<span>-xxl</span></div>
+        <div class="container-fluid">Container<span>-fluid</span></div>
+    </section>
+
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Grid</h1>
+        <div class="container-xl">
+            <div class="row">
+                <div class="col-md-3">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem eius cum voluptatum placeat. Officia doloremque possimus excepturi sequi repellat fuga deserunt tempore exercitationem laborum? Quia officia eius aliquid rem asperiores.</div>
+                <div class="col-md-3 col-sm-5">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem eius cum voluptatum placeat. Officia doloremque possimus excepturi sequi repellat fuga deserunt tempore exercitationem laborum? Quia officia eius aliquid rem asperiores.</div>
+                <div class="col-md-3 col-sm-5">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Rem eius cum voluptatum placeat. Officia doloremque possimus excepturi sequi repellat fuga deserunt tempore exercitationem laborum? Quia officia eius aliquid rem asperiores.</div>
+            </div>
+        </div>
+    </section>
+
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Tipografia</h1>
+        <h1>h1. Título principal</h1>
+        <h2>h2. Título secundario</h2>
+        <h3>h3. Título terciario</h3>
+        <h4>h4. Título cuaternario</h4>
+        <h5>h5. Título quinario</h5>
+        <h6>h6. Título senario</h6>
+
+        <p>Este es un parrafo</p>
+
+        <!-- Displays -->
+            <h1 class="display-1">Display 1</h1>
+            <h1 class="display-2">Display 2</h1>
+            <h1 class="display-3">Display 3</h1>
+            <h1 class="display-4">Display 4</h1>
+            <h1 class="display-5">Display 5</h1>
+            <h1 class="display-6">Display 6</h1>
+        <!-- font sizes -->
+            <h1 class="fs-1">Font size 1</h1>
+            <h1 class="fs-2">Font size 2</h1>
+            <h1 class="fs-3">Font size 3</h1>
+            <h1 class="fs-4">Font size 4</h1>
+            <h1 class="fs-5">Font size 5</h1>
+            <h1 class="fs-6">Font size 6</h1>
+        <!-- font weight -->
+            <h1 class="fw-light">Font weight light</h1>
+            <h1 class="fw-normal">Font weight normal</h1>
+            <h1 class="fw-bold">Font weight bold</h1>
+        <!-- text align -->
+            <h1 class="text-start">Text align start</h1>
+            <h1 class="text-center">Text align center</h1>
+            <h1 class="text-end">Text align end</h1>
+        <!-- con media queries -->
+            <h1 class="text-sm-start ">Text align start (sm)</h1>
+            <h1 class="text-sm-center ">Text align center (sm)</h1>
+            <h1 class="text-sm-end ">Text align end (sm)</h1>
+            <h1 class="text-md-start ">Text align start (md)</h1>
+            <h1 class="text-md-center ">Text align center (md)</h1>
+            <h1 class="text-md-end ">Text align end (md)</h1>
+            <h1 class="text-lg-start   ">Text align start (lg)</h1>
+            <h1 class="text-lg-center  ">Text align center (lg)</h1>
+            <h1 class="text-lg-end ">Text align end (lg)</h1>
+            <h1 class="text-xl-start   ">Text align start (xl)</h1>
+            <h1 class="text-xl-center  ">Text align center (xl)</h1>
+            <h1 class="text-xl-end">Text align end (xl)</h1>
+            <!-- Capitalization -->
+            <h1 class="text-capitalize">Text capitalize</h1>
+            <h1 class="text-lowercase">Text lowercase</h1>
+            <h1 class="text-uppercase">Text uppercase</h1>
+
+    </section>
+
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Colores en Bootstrap</h1>
+        <!-- Colores-->
+             <div class="container p-4">    
+                <h2 class="fw-bold my-3 text-center">Colores de texto</h2>
+                 <p class="text-primary ">Texto de color primario</p>
+                 <p class="text-secondary">Texto de color secundario</p>
+                 <p class="text-success">Texto de color éxito</p>
+                 <p class="text-danger">Texto de color peligro</p>
+                 <p class="text-warning">Texto de color advertencia</p>
+                 <p class="text-info">Texto de color información</p>
+                 <p class="text-light">Texto de color claro</p>
+                 <p class="text-dark">Texto de color oscuro</p>
+                 <p class="text-body">Texto de color cuerpo</p>
+                 <p class="text-muted">Texto de color atenuado</p>
+                 <p class="text-white">Texto de color blanco</p>
+             </div>
+            
+    </section>
+
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Imágenes</h1>
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <img src="img/curso_1.jpg" alt="imagen curso" class="img-fluid rounded-circle">
+                </div>
+                <div class="col-md-4 mb-4">
+                    <img src="img/curso_2.jpg" alt="imagen curso" class="img-fluid rounded-pill">
+                </div>
+                <div class="col-md-4 mb-4">
+                    <img src="img/curso_3.jpg" alt="imagen curso" class="img-fluid rounded-0">
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="seccion container">
+        <h1 class="text-center my-5 heading">Botones</h1>
+        <div class="botones_normales row mb-5">
+            <button type="button" class="btn btn-primary col-4"><i class="bi bi-person-fill-add"></i> Agregar</button>
+            <button type="button" class="btn btn-secondary col-4"><i class="bi bi-pencil-fill"></i> Editar</button>
+            <button type="button" class="btn btn-success col-4"><i class="bi bi-check-circle-fill"></i> Guardar</button>
+            <button type="button" class="btn btn-danger col-4"><i class="bi bi-x-circle-fill"></i> Eliminar</button>
+            <button type="button" class="btn btn-warning col-4"><i class="bi bi-exclamation-triangle-fill"></i> Advertencia</button>
+            <button type="button" class="btn btn-info col-4"><i class="bi bi-info-circle-fill"></i> Información</button>
+            <button type="button" class="btn btn-light col-4"><i class="bi bi-lightbulb-fill"></i> Claro</button>
+            <button type="button" class="btn btn-dark col-4"><i class="bi bi-moon-fill"></i> Oscuro</button>
+        </div>
+        <div class="botones_outline row">
+            <button type="button" class="btn btn-outline-primary col-4"><i class="bi bi-person-fill-add"></i> Add</button>
+            <button type="button" class="btn btn-outline-secondary col-4"><i class="bi bi-pencil-fill"></i> Edit</button>
+            <button type="button" class="btn btn-outline-success col-4"><i class="bi bi-check-circle-fill"></i> Save</button>
+            <button type="button" class="btn btn-outline-danger col-4"><i class="bi bi-x-circle-fill"></i> Delete</button>
+            <button type="button" class="btn btn-outline-warning col-4"><i class="bi bi-exclamation-triangle-fill"></i> Warning</button>
+            <button type="button" class="btn btn-outline-info col-4"><i class="bi bi-info-circle-fill"></i> Info</button>
+            <button type="button" class="btn btn-outline-light bg-dark col-4"><i class="bi bi-lightbulb-fill"></i> Light</button>
+            <button type="button" class="btn btn-outline-dark col-4"><i class="bi bi-moon-fill"></i> Dark</button>
+        </div>
+    </section>
+
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Margins y Paddings</h1>
+
+
+    </section>
+
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Spinners</h1>
+
+    </section>
+
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Cards</h1>
+
+    </section>
+
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Formularios</h1>
+
+    </section>
+
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Toasts</h1>
+
+    </section>
+
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Carousel</h1>
+
+    </section>
+    
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Modals</h1>
+
+    </section>
+
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Navs</h1>
+   
+    </section>
+    
+    <section class="seccion">
+        <h1 class="text-center my-5 heading">Off Canvas</h1>
+
+    </section>
+
+</html>
